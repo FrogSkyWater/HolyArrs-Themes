@@ -4,7 +4,7 @@
 	"name": "Shinjuku 84",
 	"author": "Baptiste",
 	"github": "baptiste-gislot",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Neon signs over a wet Tokyo street in 1984. Hot pink and cyan on midnight blue in the dark, a pastel dawn in the light.",
 	"light": {
 		"bg": "#e6e7f4",
@@ -41,8 +41,8 @@
 		"line": "rgb(192 202 245 / 11%)",
 		"line-strong": "rgb(192 202 245 / 23%)",
 		"text": "#dfe4ff",
-		"text-muted": "#a5afd9",
-		"text-faint": "#8f99c4",
+		"text-muted": "#bfc7ee",
+		"text-faint": "#aeb8e2",
 		"accent": "#ff6ac8",
 		"accent-text": "#ff8ad4",
 		"on-accent": "#000000",
@@ -112,9 +112,9 @@
 			"card": "dark-card.webp",
 			"anchor": "50% 50%",
 			"wash": 58,
-			"washMid": 30,
+			"washMid": 54,
 			"washMidAt": 55,
-			"washEnd": 40
+			"washEnd": 58
 		}
 	}
 }
