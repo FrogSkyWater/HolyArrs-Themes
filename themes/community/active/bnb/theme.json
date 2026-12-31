@@ -4,6 +4,7 @@
 	"name": "BnB",
 	"author": "frogskywater",
 	"version": "1.0.0",
+	"github": "FrogSkyWater",
 	"description": "Clean white canvas with a warm coral accent, near-black text and soft rounded corners. Inspired by the Airbnb design system, with a matching dark mode.",
 	"light": {
 		"bg": "#ffffff",
