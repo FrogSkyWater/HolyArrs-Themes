@@ -10,14 +10,14 @@
 		"bg": "#b7b6be",
 		"surface-1": "#dddce2",
 		"surface-2": "#cbcad2",
-		"surface-3": "#b3b2bc",
+		"surface-3": "#c2c1ca",
 		"line": "#a4a3ae",
 		"line-strong": "#55545f",
 		"text": "#15141b",
 		"text-muted": "#383742",
 		"text-faint": "#42414c",
 		"accent": "#a30d12",
-		"accent-text": "#850a0e",
+		"accent-text": "#6a070b",
 		"on-accent": "#ffffff",
 		"inverse": "#15141b",
 		"ok": "#0b5434",
@@ -96,8 +96,8 @@
 			"video": "light.mp4",
 			"card": "light-card.webp",
 			"anchor": "50% 50%",
-			"wash": 0,
-			"washEnd": 0,
+			"wash": 85,
+			"washEnd": 85,
 			"minimal": "hide"
 		},
 		"dark": {
@@ -106,8 +106,8 @@
 			"video": "dark.mp4",
 			"card": "dark-card.webp",
 			"anchor": "50% 50%",
-			"wash": 0,
-			"washEnd": 0,
+			"wash": 65,
+			"washEnd": 65,
 			"minimal": "hide"
 		}
 	},
